@@ -25,6 +25,6 @@ publicado por falta de aprovação. Copiado para posts/2026-11-27/reel/ em vez d
 usuário. Detalhes de tendência, alternativas e produção: ver relatório de 26/11. Sem Black Friday.
 **Legenda:** ver reel/caption.txt (4 emojis, 8 hashtags).
 
-**Publicação:** aguardando aprovação do usuário (perguntado em 26/11 e 27/11 se os Reels voltam a sair sem aprovação)
+**Publicação:** não publicado — sem aprovação do usuário (a rotina das 18:00 só chegou à sessão em 02/12)
 **Link:** —
 **Erros:** nenhum
