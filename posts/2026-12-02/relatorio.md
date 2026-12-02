@@ -12,8 +12,8 @@ para "a retrospectiva do seu negócio": 5 números para olhar antes de planejar 
 inventados. Slides conferidos.
 **Legenda:** ver carrossel/caption.txt (7 emojis, 8 hashtags).
 
-**Publicação:** aguardando 09:00 (rotina automática)
-**Link:** —
+**Publicação:** publicado em 02/12/2026 às 09:05 (rotina automática)
+**Link:** https://www.instagram.com/p/Dgcg3dSjO--/
 **Erros:** nenhum
 
 ## Etapas perdidas de 27/11 (18:00) a 01/12
