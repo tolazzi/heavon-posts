@@ -12,6 +12,9 @@ Exemplos do site: "Tráfego sem estratégia queima dinheiro." / "Site bonito que
 com degradê para laranja #F05A28, títulos em Sora, texto em Inter, marca "HEAVON" com o "O" em vermelho.
 Use `**trecho**` no texto para destacar em degradê.
 
+> **PAUSADO pelo usuário em 02/12/2026.** As tarefas agendadas (05:00, 09:00, 13:00, 18:00 e o radar de segunda) estão
+> desativadas. Não crie nem publique nada até o usuário pedir para retomar. Para retomar: reativar as tarefas agendadas.
+
 ## Agenda
 | Horário | Etapa |
 |---|---|
